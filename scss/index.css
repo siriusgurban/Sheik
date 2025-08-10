@@ -1,0 +1,199 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Raleway", sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.row {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  width: 100%;
+  height: 100vh;
+}
+main .container .row .header {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .container .row .header a {
+  width: 58px;
+  height: 20px;
+}
+main .container .row .header a img {
+  width: 100%;
+  height: 100%;
+}
+main .container .row .header nav .navList {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .container .row .header nav .navList .navItem a {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111111;
+  padding: 20px 10px;
+  transition: all 0.5s ease-in-out;
+}
+main .container .row .header nav .navList .navItem a:hover {
+  text-decoration: underline;
+  transition: all 0.5s ease-in-out;
+}
+main .container .row .header nav .navList .navItem a.active {
+  color: #ff9900;
+}
+main .container .row .header .headerRight {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .container .row .header .headerRight div {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main .container .row .header .headerRight div i {
+  font-size: 18px;
+  transition: all 0.3s ease-in-out;
+}
+main .container .row .header .headerRight div i:hover {
+  cursor: pointer;
+}
+main .container .row .header .headerRight .basket {
+  position: relative;
+}
+main .container .row .header .headerRight .basket .basketContent {
+  display: none;
+  position: absolute;
+  bottom: -300px;
+  height: 300px;
+  width: 300px;
+  padding: 10px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: #f7f7f7;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  z-index: 2;
+}
+main .container .row .header .headerRight .basket .basketContent h4 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111111;
+  height: 50px;
+}
+main .container .row .header .headerRight .basket .basketContent .basketItems {
+  display: flex;
+  flex-direction: column;
+  width: 270px;
+  height: 100%;
+  gap: 10px;
+}
+main .container .row .header .headerRight .basket .basketContent .basketItems .basketItem {
+  display: flex;
+  width: 270px;
+  height: 100%;
+}
+main .container .row .header .headerRight .basket .basketContent .basketItems .basketItem img {
+  width: 80px;
+  height: 80px;
+  border-radius: 5px;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+}
+main .container .row .header .headerRight .basket .basketContent .basketItems .basketItem .basketItemInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 2px;
+}
+main .container .row .header .headerRight .basket .basketContent .basketItems .basketItem .basketItemInfo h3 {
+  text-align: center;
+}
+main .container .row .header .headerRight .basket .basketContent .basketItems .basketItem .removeItem i {
+  color: red;
+}
+main .container .row .header .headerRight .basket .basketContent .total {
+  width: 100%;
+  height: 20px;
+  text-align: center;
+}
+main .gray {
+  width: 100%;
+  height: 60px;
+  background-color: #f7f7f7;
+}
+main .product {
+  padding: 20px 0;
+}
+main .product .container .row .productList {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+main .product .container .row .productList .productItem {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+main .product .container .row .productList .productItem img {
+  max-width: 357px;
+  width: 100%;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+main .product .container .row .productList .productItem img:hover {
+  transition: all 0.3s ease;
+  filter: grayscale(1.5);
+  transform: scale(1.05);
+}
+main .product .container .row .productList .productItem .productItemInfo {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+  gap: 10px;
+}
+main .product .container .row .productList .productItem .productItemInfo .add {
+  height: 30px;
+  padding: 5px 10px;
+  border: 1px solid #111111;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #111111;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+main .product .container .row .productList .productItem .productItemInfo .add:hover {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  transform: scale(1.05);
+  color: #f7f7f7;
+  background-color: #111111;
+}/*# sourceMappingURL=index.css.map */
